@@ -1,0 +1,13 @@
+{
+  "name": "Accessibility Guardian",
+  "description": "Checks that spooky effects respect accessibility preferences",
+  "version": "1.0.0",
+  "trigger": {
+    "type": "onSave",
+    "pattern": "**/*.tsx"
+  },
+  "action": {
+    "type": "prompt",
+    "prompt": "Review the saved file for accessibility concerns. Ensure: 1) Animations respect prefers-reduced-motion, 2) Interactive elements have proper ARIA labels, 3) Color contrast is sufficient, 4) Cursor:none elements have fallbacks. Report any issues found."
+  }
+}

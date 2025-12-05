@@ -1,0 +1,12 @@
+{
+  "name": "Spooky Commit Messages",
+  "description": "Generates Halloween-themed commit messages for the haunted portfolio",
+  "version": "1.0.0",
+  "trigger": {
+    "type": "manual"
+  },
+  "action": {
+    "type": "prompt",
+    "prompt": "Generate a spooky, Halloween-themed git commit message for the recent changes. Use emojis like 🎃👻💀🦇🕷️ and make it fun but still descriptive. Keep it under 72 characters for the title, with an optional body."
+  }
+}

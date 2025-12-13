@@ -7,6 +7,10 @@ A spine-chilling, Halloween-themed developer portfolio built for **Kiroween 2025
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Tailwind](https://img.shields.io/badge/Tailwind-4-cyan)
 
+## 🌐 Live Demo
+
+**[👻 Enter the Haunted Portfolio](https://haunted-portfolio.netlify.app)** *(if you dare...)*
+
 ## 🦇 Features
 
 ### Haunting Visual Effects
@@ -111,6 +115,8 @@ haunted-portfolio/
 ## 👻 Enter If You Dare
 
 Visit the live site and experience the horror... if you dare.
+
+**[🌐 https://haunted-portfolio.netlify.app](https://haunted-portfolio.netlify.app)**
 
 ---
 
